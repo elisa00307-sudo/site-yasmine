@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Koné Yasmine | Présidente de promo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<style>
+/* =========================
+   STYLE GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffdf5;
+    color: #333333;
+    line-height: 1.8;
+}
+
+/* =========================
+   GRANDE CARTE D'ACCUEIL
+========================= */
+
+.card1 {
+    width: 90%;
+    max-width: 1150px;
+    margin: 60px auto;
+    padding: 60px;
+    background: linear-gradient(135deg, #fff7cc, #ffffff);
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(180, 140, 0, 0.15);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    animation: apparition 1s ease;
+}
+
+/* Texte de présentation */
+
+.hero-text {
+    flex: 1;
+}
+
+.petit-titre {
+    color: #b8860b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #292929;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.slogan {
+    font-size: 20px;
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+/* Bouton */
+
+.bouton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f4c430;
+    color: #292929;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+
+    box-shadow: 0 8px 20px rgba(244, 196, 48, 0.3);
+
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background-color: #ffffff;
+    color: #ffe600;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(244, 196, 48, 0.4);
+}
+
+/* Image principale */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 380px;
+    height: 430px;
+    object-fit: cover;
+
+    border-radius: 25px;
+    border: 8px solid white;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+
+    animation: flottement 4s ease-in-out infinite;
+}
+
+/* =========================
+   CARTE PRESENTATION
+========================= */
+
+.card2 {
+    width: 85%;
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 55px;
+
+    background-color: white;
+    border-radius: 25px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+
+    border-top: 6px solid #f4c430;
+}
+
+.card2 h2 {
+    font-size: 32px;
+    color: #292929;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.presentation p {
+    margin-bottom: 20px;
+    color: #555555;
+    text-align: justify;
+}
+
+.presentation h3 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #8b5cf6;
+    font-size: 24px;
+}
+
+/* =========================
+   GALERIE PHOTOS
+========================= */
+
+.galerie {
+    width: 90%;
+    max-width: 1150px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.galerie h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #292929;
+}
+
+.galerie > p {
+    color: #777777;
+    margin-bottom: 40px;
+}
+
+/* Grille des photos */
+
+.photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Chaque photo */
+
+.photos img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+
+    border-radius: 20px;
+    padding: 8px;
+    background-color: white;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+    transition: 0.4s;
+}
+
+/* Animation au passage de la souris */
+
+.photos img:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 18px 35px rgba(244, 196, 48, 0.25);
+}
+
+.photos video {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+
+    border-radius: 20px;
+    padding: 8px;
+    background-color: white;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+    transition: 0.4s;
+}
+
+/* Animation au passage de la souris */
+
+.photos video:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 18px 35px rgba(244, 196, 48, 0.25);
+}
+
+
+/* SECTION SONDAGE YASMIN */
+
+.sondage-yasmin {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+}
+
+/* Carte blanche */
+
+.sondage-carte {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border: 2px solid #eeeeee;
+    border-radius: 28px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* Petit titre */
+
+.sondage-petit-titre {
+    display: inline-block;
+    color: #8b5cf6;
+    background: #f3eaff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Grand titre */
+
+.sondage-carte h2 {
+    font-size: 28px;
+    color: #222222;
+    margin: 20px 0 10px;
+}
+
+/* Description */
+
+.sondage-description {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Boutons */
+
+.sondage-boutons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.bouton-vote {
+    border: none;
+    padding: 15px;
+    border-radius: 16px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Bouton OUI */
+
+.bouton-vote.oui {
+    background: #8b5cf6;
+    color: white;
+}
+
+.bouton-vote.oui:hover {
+    background: #7444d8;
+    transform: translateY(-3px);
+}
+
+/* Bouton NON */
+
+.bouton-vote.non {
+    background: #f3f3f3;
+    color: #333333;
+}
+
+.bouton-vote.non:hover {
+    background: #e7e7e7;
+    transform: translateY(-3px);
+}
+
+/* Résultats */
+
+.sondage-resultats {
+    display: none;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.resultat-ligne {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Barres de pourcentage */
+
+.barre {
+    width: 100%;
+    height: 10px;
+    background: #eeeeee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+.barre-remplie {
+    height: 100%;
+    width: 0%;
+    border-radius: 20px;
+    transition: width 0.8s ease;
+}
+
+.oui-barre {
+    background: #8b5cf6;
+}
+
+.non-barre {
+    background: #bdbdbd;
+}
+
+/* Nombre de votes */
+
+.nombre-votes {
+    text-align: center;
+    color: #777777;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* Message */
+
+.sondage-message {
+    color: #999999;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Téléphones */
+
+@media (max-width: 600px) {
+
+    .sondage-carte {
+        padding: 30px 20px;
+        border-radius: 24px;
+    }
+
+    .sondage-carte h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+
+/* =========================
+   PIED DE PAGE
+========================= */
+
+footer {
+    margin-top: 100px;
+    padding: 30px;
+    text-align: center;
+
+    background-color: #292929;
+    color: #f4c430;
+
+    font-size: 14px;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flottement {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   VERSION TELEPHONE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    .card1 {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 25px;
+        margin: 30px auto;
+        gap: 35px;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .slogan {
+        font-size: 17px;
+    }
+
+    .hero-image img {
+        height: 350px;
+        max-width: 300px;
+    }
+
+    .card2 {
+        padding: 30px 25px;
+        margin: 50px auto;
+    }
+
+    .card2 h2 {
+        font-size: 27px;
+    }
+
+    .presentation p {
+        text-align: left;
+    }
+
+    .galerie h2 {
+        font-size: 27px;
+    }
+
+    .photos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .photos img {
+        height: 200px;
+    }
+}
+
+/* =========================
+   PETITS TELEPHONES
+========================= */
+
+@media screen and (max-width: 450px) {
+
+    .photos {
+        grid-template-columns: 1fr;
+    }
+
+    .photos img {
+        height: 300px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+}
+
+</style>
+<body>
+
+    <!-- ENTÊTE -->
+
+    <section class="card1">
+
+        <div class="hero-text">
+
+            <p class="petit-titre">
+                TERMINALE • ÉLECTION DE PROMO
+            </p>
+
+            <h1>Koné Yasmine</h1>
+
+            <p class="slogan">
+                La présidente de promo qu'il nous faut !
+            </p>
+
+            <a href="#presentation" class="bouton">
+                Découvrir ma candidature ↓
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/IMG_9720%20copie%20copie.jpg.jpeg" alt="Photo de Yasmine">
+
+        </div>
+
+    </section>
+
+
+    <!-- PRÉSENTATION -->
+
+    <section class="card2" id="presentation">
+
+        <h2>Qui suis-je ?</h2>
+
+        <div class="presentation">
+
+            <p>
+                Ceux qui la voient de loin retiennent surtout sa
+                facette sérieuse, studieuse, travailleuse et
+                consciencieuse.
+            </p>
+
+            <p>
+                C’est vrai : Yasmine sait ce qu’elle veut.
+                Elle est organisée, elle a le sens des responsabilités
+                et, quand elle s’engage, elle le fait avec le cœur.
+            </p>
+
+            <p>
+                Mais ceux qui la connaissent vraiment savent
+                qu’il y a une autre Yasmine.
+                Car la réduire à cela, c’est passer à côté
+                de l’essentiel.
+            </p>
+
+            <p>
+                Yasmine est aussi une fille vivante et spontanée,
+                qui aime rire aux éclats, plaisanter, se lâcher
+                dans les bons moments et partager de vraies complicités.
+            </p>
+
+            <p>
+                Elle sait être à l’écoute, complice et détendue,
+                tout en profitant pleinement des bons moments.
+            </p>
+
+            <h3>Pourquoi je me présente ? </h3>
+
+            <p>
+                Je me présente parce que notre année de Terminale
+                mérite une organisation solide, une ambiance saine
+                mais inoubliable, et des projets qui nous ressemblent
+                vraiment.
+            </p>
+
+            <p>
+                Je ne veux pas de ce rôle pour l’étiquette,
+                mais parce que je sais ce qu’il faut pour faire
+                aboutir nos idées, du baptême au bal, et pour
+                garder notre promo unie, aujourd’hui comme
+                après le lycée.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="galerie">
+
+        <h2>Pour l'ambiance du bal ? Ne vous en faites surtout pas !</h2>
+
+        <p>
+            Au-delà de la rigueur, du sérieux et de l’engagement, Je suis aussi une personne pleine de joie, 
+            de douceur et de bonne humeur. Toujours prête à partager un sourire, à rire avec les autres et à faire vivre de beaux moments, 
+            je sais s’ambiancer et entraîner toute la promo dans une incroyable énergie. Parce que je sais qu’un bal de promo, ce n’est pas seulement une belle organisation, 
+            c’est aussi des rires, de la musique, des souvenirs inoubliables et une ambiance qui restera à jamais gravée dans nos cœurs.
+             Avec moi, le sérieux a sa place, mais la joie de vivre l'instant présent aussi ! 💜
+        </p>
+
+        <div class="photos">
+
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2014.00.24.mp4" alt="Souvenir 1" controls></video>
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2013.58.08.mp4" alt="Souvenir 2" controls></video>
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2013.58.11.mp4" alt="Souvenir 3" controls></video>
+
+
+        </div>
+
+    </section>
+
+    <!-- GALERIE DE 6 PHOTOS -->
+
+    <section class="galerie">
+
+        <h2>Quelques souvenirs ✨</h2>
+
+        <p>
+            Des sourires, des moments partagés et de beaux
+            souvenirs à construire ensemble.
+        </p>
+
+        <div class="photos">
+
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2014.00.1.mp4" alt="Souvenir 1" controls></video>
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2013.30.23.mp4" alt="Souvenir 2" controls></video>
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2014.00.31.mp4" alt="Souvenir 3" controls></video>
+            <video src="https://raw.githubusercontent.com/elisa00307-sudo/site-yasmine/main/WhatsApp%20Video%202026-11-28%20at%2014.00.35.mp4" alt="Souvenir 4" controls></video>
+        </div>
+
+    </section>
+
+
+<!-- SONDAGE YASMIN -->
+<section class="sondage-yasmin">
+
+    <div class="sondage-carte">
+
+        <span class="sondage-petit-titre">
+            PETIT SONDAGE 💜
+        </span>
+
+        <h2> Alors, qu'attends-tu pour voter Koné Yasmine ?</h2>
+
+        <p class="sondage-description">
+            Voteras-tu pour moi ? Clique sur le bouton correspondant à ton choix !
+        </p>
+
+        <div class="sondage-boutons">
+
+            <button class="bouton-vote oui" onclick="voter('oui')">
+                Ouiii bien sûr !
+            </button>
+
+            <button class="bouton-vote non" onclick="voter('non')">
+                Je ne sais pas encore...
+            </button>
+
+            <button class="bouton-vote non" onclick="voter('non')">
+                Non, je ne voterai pas pour toi.
+            </button>
+
+        </div>
+
+        <!-- Résultats -->
+        <div class="sondage-resultats" id="resultats">
+
+            <div class="resultat-ligne">
+                <span>OUI</span>
+                <span id="pourcentage-oui">0%</span>
+            </div>
+
+            <div class="barre">
+                <div class="barre-remplie oui-barre" id="barre-oui"></div>
+            </div>
+
+            <div class="resultat-ligne">
+                <span>NON</span>
+                <span id="pourcentage-non">0%</span>
+            </div>
+
+            <div class="barre">
+                <div class="barre-remplie non-barre" id="barre-non"></div>
+            </div>
+
+            <p class="nombre-votes">
+                <span id="total-votes">0</span> vote(s)
+            </p>
+
+        </div>
+
+        <p class="sondage-message" id="message-vote">
+            Ton avis compte !
+        </p>
+
+    </div>
+
+</section>
+
+
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+
+        Koné Yasmine • Une promo, une vision, un avenir.
+
+    </footer>
+    <script>
+    document.querySelectorAll("video").forEach(video => {
+    video.muted = true;
+})
+
+
+const videos = document.querySelectorAll("video");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        const video = entry.target;
+
+        if (entry.isIntersecting) {
+            video.muted = true;
+            video.play().catch(() => {});
+        } else {
+            video.pause();
+        }
+    });
+}, {
+    threshold: 0.5
+});
+
+videos.forEach(video => {
+    video.muted = true;
+    video.playsInline = true;
+    observer.observe(video);
+});
+
+
+/* SONDAGE YASMIN */
+
+let votesOui = 0;
+let votesNon = 0;
+
+// Charger les votes enregistrés
+votesOui = Number(localStorage.getItem("votesOui")) || 0;
+votesNon = Number(localStorage.getItem("votesNon")) || 0;
+
+// Afficher les résultats
+function afficherResultats() {
+
+    let total = votesOui + votesNon;
+
+    let pourcentageOui = 0;
+    let pourcentageNon = 0;
+
+    if (total > 0) {
+        pourcentageOui = Math.round((votesOui / total) * 100);
+        pourcentageNon = 100 - pourcentageOui;
+    }
+
+    document.getElementById("pourcentage-oui").textContent =
+        pourcentageOui + "%";
+
+    document.getElementById("pourcentage-non").textContent =
+        pourcentageNon + "%";
+
+    document.getElementById("barre-oui").style.width =
+        pourcentageOui + "%";
+
+    document.getElementById("barre-non").style.width =
+        pourcentageNon + "%";
+
+    document.getElementById("total-votes").textContent = total;
+}
+
+// Voter
+function voter(choix) {
+
+    // Empêcher plusieurs votes sur le même navigateur
+    if (localStorage.getItem("dejaVote")) {
+        document.getElementById("message-vote").textContent =
+            "Tu as déjà voté ! Merci 💜";
+
+        return;
+    }
+
+    if (choix === "oui") {
+        votesOui++;
+    } else {
+        votesNon++;
+    }
+
+    // Enregistrer les votes
+    localStorage.setItem("votesOui", votesOui);
+    localStorage.setItem("votesNon", votesNon);
+    localStorage.setItem("dejaVote", "oui");
+
+    // Afficher les résultats
+    document.getElementById("resultats").style.display = "block";
+
+    document.getElementById("message-vote").textContent =
+        "Merci pour ton vote ! 💜";
+
+    afficherResultats();
+
+    // Désactiver les boutons
+    document.querySelectorAll(".bouton-vote").forEach(bouton => {
+        bouton.disabled = true;
+        bouton.style.opacity = "0.6";
+    });
+}
+
+// Afficher les résultats déjà enregistrés
+afficherResultats();
+
+
+    </script>
+</body>
+</html>
